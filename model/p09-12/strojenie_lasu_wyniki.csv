@@ -1,0 +1,5 @@
+konfiguracja,drzewa,minleaf,mtry,walidacja_proc,test_proc
+domyślny las,300,5,4,NaN,26.8492063492063
+najlepszy z grid search,50,20,3,31.2299074753138,27.5257936507937
+najlepszy z random search,76,12,2,30.2263263114631,28.3710317460317
+coarse to fine,35,20,3,31.2506848695089,27.6666666666667
