@@ -42,8 +42,6 @@ sr_traf = mean(trafnosc, 2);  sd_traf = std(trafnosc, 0, 2);
 figure('Color', 'w');
 errorbar(sr_czas, sr_traf, sd_traf, sd_traf, sd_czas, sd_czas, 'o-', 'LineWidth', 1.2);
 text(sr_czas + 0.01, sr_traf + 1.5, liczby_drzew + " drzew", 'FontSize', 10);
-yline(14, '--', 'losowe typowanie', 'FontSize', 10);
-yline(31, '--', 'koń z najlepszą średnią miejsca', 'FontSize', 10);
 ylim([0 60]); xlim([0 0.5]);
 set(gca, 'FontSize', 10);
 xlabel('średni czas uczenia [s]'); ylabel('średnia trafność [% gonitw]');
