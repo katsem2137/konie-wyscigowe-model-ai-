@@ -18,6 +18,8 @@ i kursów totalizatora.
 
 ![Ile mamy danych](eda/wykresy/eda_1_ile_danych.png)
 
+*Kasia: ile startów miały konie z Partynic w kolejnych latach na poszczególnych torach i ile gonitw każdego rodzaju odbyło się na Partynicach w każdym sezonie.*
+
 ## 14.10.2026 (lab 2): baza i analiza danych
 
 **Ustalenia:** prowadzący zalecił tylko konie z Polski, analizę danych z dużą liczbą wykresów i okno przeszłości
@@ -30,9 +32,15 @@ a koń z najlepszą średnią miejsca wygrywa w ok. 30% gonitw, gdy losowy typ t
 
 ![Liczba startów na konia](eda/wykresy/okno_1_starty_na_konia.png)
 
+*Kasia: ile startów w karierze mają konie z bazy, a po prawej ilu koni ma co najmniej 10, 20, 50 i 100 startów.*
+
 ![Stan toru w kolejnych latach](eda/wykresy/eda_4_stan_toru_lata.png)
 
+*Kasia: udział stanów toru w gonitwach płaskich w kolejnych latach, a test chi-kwadrat pokazuje, że stan toru zależy od roku.*
+
 ![Trafność reguły dla różnych okien przeszłości](eda/wykresy/okno_5_trafnosc.png)
+
+*Kasia: jak często wygrywa koń z najlepszą statystyką z przeszłości (średnia, mediana albo dominanta miejsca, odsetek wygranych) liczoną z ostatnich N startów albo z ostatnich T dni przed gonitwą.*
 
 ## 28.10.2026 (lab 3): pierwszy model
 
@@ -46,6 +54,8 @@ z 10 uruchomień wynosi 28–54% zależnie od progu. Czas uczenia rośnie z licz
 
 ![Czas uczenia a trafność lasu](model/wykresy/las_czas_vs_trafnosc.png)
 
+*Kasia: średni czas uczenia i średnia trafność lasu z 50, 100, 200, 300 i 500 drzewami, po 10 prób na teście z sezonu 2013.*
+
 ## 13.11.2026 (lab 4): każdy sezon osobno, las i regresja
 
 **Ustalenia:** sprawdzić, ile koni zostaje w gonitwie przy kolejnych progach, policzyć każdy sezon 2013–2023 osobno
@@ -58,9 +68,15 @@ w 13,6%, ale przewaga lasu nad regułą mieści się w przypadku (p = 0,15), a w
 
 ![Trafność lasu i liczba koni przy progach](model/wykresy/las_trafnosc_progi.png)
 
+*Kasia: trafność lasu z 300 drzewami na teście z sezonu 2013 przy progu 3, 5, 10 i 15 startów, a nad słupkami liczba gonitw testowych i średnia liczba koni w gonitwie.*
+
 ![Las z 50 i ze 100 drzewami w każdym sezonie](model/wykresy/las_sezony.png)
 
+*Kasia: trafność lasu z 50 i ze 100 drzewami w każdym sezonie 2013–2023 (średnia ± odchylenie z 10 uruchomień), a pod spodem średnia liczba koni i liczba gonitw w teście.*
+
 ![Las, regresja i reguła w kolejnych sezonach](model/wykresy/porownanie_sezony_prog3.png)
+
+*Kacper i Kasia: las, regresja, reguła i losowy typ w każdym sezonie, ich rozrzut, średnia i przewaga modeli nad regułą (skrypt Kacpra, podział każdego sezonu na 3/4 i 1/4 poprawiła Kasia).*
 
 ## 25.11.2026 (lab 5): walidacja i strojenie
 
@@ -79,8 +95,16 @@ bo cechy pochodzą tylko ze startów sprzed gonitwy, a standaryzację regresji l
 
 ![Ile poprzednich sezonów do treningu](model/p09-12/okna_wstecz.png)
 
+*Kacper: regresja, las, reguła i losowy typ, gdy model uczy się na 1, 2 albo 3 poprzednich sezonach, a testem jest cały następny sezon (2016–2023).*
+
 ![Strojenie lasu: grid search, random search, coarse to fine](model/p09-12/strojenie_lasu.png)
+
+*Kacper: strojenie lasu metodami grid search, random search i coarse to fine, czas każdej z nich i trafność dostrojonych lasów na sezonach 2022–2023 obok regresji, reguły i losowego typu.*
 
 ![Las a liczba drzew, boosting z early stopping](model/p09-12/boosting_early_stopping.png)
 
+*Kacper: trafność lasu zależnie od liczby drzew, strata boostingu na walidacji w kolejnych cyklach z wybranym punktem stopu i wyniki na sezonach 2022–2023.*
+
 ![Jaka część sezonu na trening](model/wykresy/podzial_sezonu.png)
+
+*Kasia: las, reguła i losowy typ, gdy na trening idzie od 50 do 90% sezonu (średnia z 11 sezonów ± odchylenie, nad słupkami liczba gonitw testowych).*
